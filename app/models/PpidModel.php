@@ -37,7 +37,7 @@ class PpidModel {
         $row = $stmt->fetch();
         
         if ($row && !empty($row['file'])) {
-            $filePath = '../public/uploads/ppid/' . $row['file'];
+            $filePath = $_SERVER['DOCUMENT_ROOT'] . '/uploads/ppid/' . $row['file'];
             if (file_exists($filePath)) {
                 unlink($filePath);
             }
@@ -55,7 +55,7 @@ class PpidModel {
             $stmt->execute([':id' => $id]);
             $row = $stmt->fetch();
             if ($row && !empty($row['file'])) {
-                $filePath = '../public/uploads/ppid/' . $row['file'];
+                $filePath = $_SERVER['DOCUMENT_ROOT'] . '/uploads/ppid/' . $row['file'];
                 if (file_exists($filePath)) { unlink($filePath); }
             }
 

@@ -19,12 +19,12 @@ $base_url = $protocol . '://' . $_SERVER['HTTP_HOST'] . rtrim(dirname($_SERVER['
 <!-- MAIN CONTENT WRAPPER (Padding horizontal responsif dengan target lg:px-[120px]) -->
 <main class="overflow-hidden px-4 md:px-8 lg:px-[120px] py-12 space-y-20">
 
-    <!-- 4. SAMBUTAN KEPALA DESA -->
+     <!--4. SAMBUTAN KEPALA DESA -->
     <section class="flex flex-col md:flex-row gap-8 items-center bg-[#F7F9FC] p-6 md:p-10 rounded-3xl border border-gray-100 shadow-sm reveal-up">
         <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0">
-            <img src="<?= $base_url; ?>/assets/images/kepala-desa.jpg" alt="Kepala Desa" class="w-full h-full object-cover rounded-2xl shadow-lg border-4 border-white reveal-left">
+            <img src="<?= $base_url; ?>/assets/images/Kepala Desa.jpeg" alt="Kepala Desa" class="w-full h-full object-contain rounded-full shadow-lg border-4 border-white reveal-left">
             <div class="mt-3 text-center">
-                <p class="font-bold text-[#172033] reveal-left">Slamet Riyadi, S.Pd.</p>
+                <p class="font-bold text-[#172033] reveal-left">Sutopo</p>
             </div>
         </div>
         <div class="reveal-right">
@@ -36,9 +36,46 @@ $base_url = $protocol . '://' . $_SERVER['HTTP_HOST'] . rtrim(dirname($_SERVER['
             
         </div>
     </section>
+    
+    
+    <!-- 4. SAMBUTAN KEPALA DESA -->
+    <!--<section class="flex flex-col md:flex-row gap-8 items-center bg-[#F7F9FC] p-6 md:p-10 rounded-3xl border border-gray-100 shadow-sm reveal-up">-->
+        
+    <!--    <div class="w-48 md:w-64 flex-shrink-0">-->
+    <!--        <div class="w-full h-64 md:h-80 bg-white rounded-2xl shadow-lg border-4 border-white overflow-hidden">-->
+    <!--            <img-->
+    <!--                src="<?= $base_url; ?>/assets/images/Kepala Desa.jpeg"-->
+    <!--                alt="Kepala Desa Sutopo"-->
+    <!--                class="w-full h-full object-contain reveal-left"-->
+    <!--                loading="lazy"-->
+    <!--            >-->
+    <!--        </div>-->
+    
+    <!--        <div class="mt-3 text-center">-->
+    <!--            <p class="font-bold text-[#172033] reveal-left">Sutopo</p>-->
+    <!--        </div>-->
+    <!--    </div>-->
+    
+    <!--    <div class="reveal-right">-->
+    <!--        <h2 class="text-2xl md:text-3xl font-bold text-[#172033] mb-4">-->
+    <!--            Sambutan Kepala Desa-->
+    <!--        </h2>-->
+    
+    <!--        <div class="h-1 w-28 bg-[#2F855A] rounded-full mb-4"></div>-->
+    
+    <!--        <p class="text-gray-600 leading-relaxed mb-4 text-sm md:text-base">-->
+    <!--            Selamat datang di website resmi Desa Padangan. Melalui portal ini,-->
+    <!--            kami berkomitmen untuk memberikan transparansi informasi,-->
+    <!--            mempermudah pelayanan publik, dan memperkenalkan potensi desa-->
+    <!--            kepada masyarakat luas.-->
+    <!--        </p>-->
+    <!--    </div>-->
+    
+    <!--</section>-->
+
 
     <!-- 6. PETA WILAYAH -->
-    <section class="flex flex-col lg:flex-row justify-between items-center gap-8 reveal-up">
+    <!-- <section class="flex flex-col lg:flex-row justify-between items-center gap-8 reveal-up">
         <div class="lg:w-1/2 reveal-left">
             <h3 class="text-2xl font-bold text-[#172033] mb-2">PETA WILAYAH</h3>
             <p class="text-sm text-gray-500 leading-relaxed">
@@ -55,6 +92,32 @@ $base_url = $protocol . '://' . $_SERVER['HTTP_HOST'] . rtrim(dirname($_SERVER['
                 loading="lazy" 
                 referrerpolicy="strict-origin-when-cross-origin">
             </iframe>
+        </div>
+    </section> -->
+
+    <section id="padangan-map-section" class="flex flex-col lg:flex-row justify-between items-center gap-8 reveal-up">
+        <div class="lg:w-1/2 reveal-left">
+            <h3 class="text-2xl font-bold text-[#172033] mb-2">PETA WILAYAH</h3>
+            <p class="text-sm text-gray-500 leading-relaxed">
+                Peta batas wilayah administratif Desa Padangan,<br>
+                Kecamatan Ngantru,<br>
+                Kabupaten Tulungagung
+            </p>
+        </div>
+
+        <div class="w-full lg:w-1/2 reveal-right">
+            <div class="relative h-64 md:h-80 rounded-2xl overflow-hidden shadow-sm border border-gray-200 bg-gray-100">
+                <div id="padangan-interactive-map"
+                    role="application"
+                    aria-label="Peta global interaktif, batas desa Kecamatan Ngantru, dan titik lokasi penting Desa Padangan"
+                    style="height: 430px; width: 100%; min-height: 320px; z-index: 1;">
+                </div>
+                <div id="padangan-map-status"
+                    class="absolute left-3 right-3 top-3 z-[500] rounded-lg bg-white/95 px-3 py-2 text-sm text-gray-600 shadow"
+                    role="status" aria-live="polite">
+                    Memuat peta interaktif...
+                </div>
+            </div>
         </div>
     </section>
 
@@ -138,3 +201,5 @@ $base_url = $protocol . '://' . $_SERVER['HTTP_HOST'] . rtrim(dirname($_SERVER['
     </section>
 
 </main>
+
+<script src="<?= $base_url; ?>/assets/js/map.js"></script>

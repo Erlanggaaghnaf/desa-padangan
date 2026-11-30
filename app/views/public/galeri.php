@@ -140,4 +140,3 @@ function galeriPublicJson($value)
 </div>
 
 <script src="<?= htmlspecialchars($base_url . '/assets/js/galeri.js', ENT_QUOTES, 'UTF-8'); ?>"></script>
-

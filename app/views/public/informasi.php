@@ -1,3 +1,7 @@
+<?php
+$protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+$base_url = $protocol . '://' . $_SERVER['HTTP_HOST'] . rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\');
+?>
 <!-- HEADER HALAMAN (Diberi padding atas ekstra pt-32 agar tidak tertutup navbar fixed) -->
 <section class="bg-[#F7F9FC] pt-32 pb-12 px-4 md:px-8 lg:px-[120px]">
     <h1 class="text-3xl md:text-5xl font-extrabold text-[#172033] mb-4 reveal-left">Informasi Desa</h1>
@@ -82,7 +86,7 @@
             <h2 class="text-2xl md:text-3xl font-bold text-[#172033] mb-2">Peta Lokasi Desa</h2>
         </div>
 
-        <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+        <div class="flex flex-col lg:flex-row gap-8 items-stretch justify-between">
             <!-- Informasi Wilayah (Kiri) -->
             <div class="w-full lg:w-1/3 flex flex-col gap-4 reveal-left">
                 <h4 class="font-bold text-[#172033] text-xl">Informasi Wilayah</h4>
@@ -105,7 +109,7 @@
                     </div>
                     <div>
                         <p class="text-xs text-gray-500 mb-0.5 font-semibold">Populasi</p>
-                        <p class="font-bold text-[#172033]">4.523 Jiwa</p>
+                        <p class="font-bold text-[#172033]">7.146 Jiwa</p>
                     </div>
                 </div>
 
@@ -117,24 +121,29 @@
                     <div>
                         <p class="text-xs text-gray-500 mb-1.5 font-semibold">Batas Wilayah</p>
                         <ul class="text-sm font-semibold text-[#172033] space-y-1.5">
-                            <li>Utara: Desa Pinggirsari</li>
-                            <li>Selatan: Sungai Brantas</li>
-                            <li>Timur: Desa Ngantru</li>
-                            <li>Barat: Desa Batokan</li>
+                            <li>Utara: Desa Pulorejo</li>
+                            <li>Selatan: Desa Srikaton</li>
+                            <li>Timur: Desa Jaten</li>
+                            <li>Barat: Desa Pinggirsari</li>
                         </ul>
                     </div>
                 </div>
             </div>
 
             <!-- Gambar Peta (Kanan) -->
-            <div class="w-full lg:w-2/3 min-h-[350px] lg:min-h-[400px] rounded-3xl overflow-hidden shadow-sm border border-gray-200 relative reveal-right">       
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.6898594747126!2d111.9543243750075!3d-8.030877891995878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78fb59fc34d539%3A0xeb4f5483057548d6!2sBalai%20Desa%20Padangan!5e0!3m2!1sid!2sid!4v1789902686862!5m2!1sid!2sid" 
-                    class="absolute inset-0 w-full h-full border-0" 
-                    allowfullscreen="" 
-                    loading="lazy" 
-                    referrerpolicy="strict-origin-when-cross-origin">
-                </iframe>  
+            <div class="w-full lg:w-2/3 reveal-right">
+                <div class="relative rounded-2xl overflow-hidden shadow-sm border border-gray-200 bg-gray-100">
+                    <div id="padangan-interactive-map"
+                        role="application"
+                        aria-label="Peta global interaktif, batas desa Kecamatan Ngantru, dan titik lokasi penting Desa Padangan"
+                        style="height: 430px; width: 100%; min-height: 320px; z-index: 1;">
+                    </div>
+                    <div id="padangan-map-status"
+                        class="absolute left-3 right-3 top-3 z-[500] rounded-lg bg-white/95 px-3 py-2 text-sm text-gray-600 shadow"
+                        role="status" aria-live="polite">
+                        Memuat peta interaktif...
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -154,3 +163,5 @@
     </section>
 
 </main>
+
+<script src="<?= $base_url; ?>/assets/js/map.js"></script>

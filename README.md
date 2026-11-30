@@ -12,7 +12,6 @@ Website informasi dan layanan digital untuk Desa Padangan, Kecamatan Ngantru, Ka
 |---|---|
 | Website publik | https://desapadangan.site/ |
 | Repository | https://github.com/Erlanggaaghnaf/desa-padangan |
-| Login administrator | https://desapadangan.site/admin/login |
 
 ---
 
@@ -47,14 +46,6 @@ Website memiliki dua area utama:
 2. Buka browser (Chrome, Firefox, Edge, atau browser lainnya).
 3. Kunjungi **https://desapadangan.site/**
 4. Gunakan menu navigasi pada website untuk membuka halaman yang diinginkan.
-
-Untuk masuk ke area administrator:
-
-1. Buka **https://desapadangan.site/admin/login**
-2. Masukkan username dan password administrator yang telah diberikan/dibuat.
-3. Setelah berhasil login, pengguna akan diarahkan ke dashboard admin.
-
-> Halaman admin tidak ditujukan untuk pengunjung umum. Jangan membagikan kredensial administrator.
 
 ### 2. Melalui Localhost (Lokal)
 
@@ -125,17 +116,12 @@ define('DB_CHARSET', 'utf8mb4');
 Buka:
 
 - Website publik: `http://localhost/desa-padangan/public/`
-- Login admin: `http://localhost/desa-padangan/public/admin/login`
 
 Jika URL rewrite tidak berfungsi, pastikan Apache mengaktifkan `mod_rewrite` dan konfigurasi `.htaccess` di folder `public` diizinkan (`AllowOverride`). Alternatif route berbasis query dapat menggunakan format:
 
 ```text
 http://localhost/desa-padangan/public/index.php?url=berita
 ```
-
-**6. Login administrator**
-
-Gunakan akun administrator lokal yang tersedia/yang telah dibuat melalui proses setup. Jangan menganggap akun produksi dapat digunakan di database lokal; akun admin tersimpan di database masing-masing environment.
 
 ---
 
@@ -311,8 +297,6 @@ Area admin digunakan oleh administrator untuk mengelola konten dan data website.
 
 ### 1. Login Admin
 
-**URL:** `/admin/login`
-
 Halaman autentikasi untuk administrator sebelum masuk ke panel pengelolaan.
 
 **Cara mengakses:**
@@ -329,8 +313,6 @@ Halaman autentikasi untuk administrator sebelum masuk ke panel pengelolaan.
 
 ### 2. Dashboard Admin
 
-**URL:** `/admin`
-
 Halaman ringkasan/dashboard setelah administrator berhasil login. Dashboard menyediakan gambaran aktivitas atau ringkasan pengelolaan website.
 
 **Cara mengakses:**
@@ -346,8 +328,6 @@ Halaman ringkasan/dashboard setelah administrator berhasil login. Dashboard meny
 
 ### 3. Manajemen Berita
 
-**URL:** `/admin/berita`
-
 Halaman untuk mengelola publikasi berita, termasuk membuat, mengubah, dan mengelola berita yang ditampilkan pada halaman public sesuai fitur yang tersedia.
 
 **Cara mengakses:**
@@ -362,8 +342,6 @@ Halaman untuk mengelola publikasi berita, termasuk membuat, mengubah, dan mengel
 ---
 
 ### 4. Manajemen Galeri
-
-**URL:** `/admin/galeri`
 
 Halaman untuk mengelola foto dokumentasi yang ditampilkan pada galeri publik.
 
@@ -381,8 +359,6 @@ Halaman untuk mengelola foto dokumentasi yang ditampilkan pada galeri publik.
 
 ### 5. Manajemen Layanan
 
-**URL:** `/admin/layanan`
-
 Halaman untuk mengelola informasi layanan desa yang ditampilkan kepada pengunjung.
 
 **Cara mengakses:**
@@ -397,8 +373,6 @@ Halaman untuk mengelola informasi layanan desa yang ditampilkan kepada pengunjun
 ---
 
 ### 6. Pengelolaan Pengaduan
-
-**URL:** `/admin/pengaduan`
 
 Halaman admin untuk melihat dan mengelola pengaduan yang masuk dari masyarakat.
 
@@ -416,8 +390,6 @@ Halaman admin untuk melihat dan mengelola pengaduan yang masuk dari masyarakat.
 
 ### 7. Master Data
 
-**URL:** `/admin/master-data`
-
 Halaman pengelolaan data pendukung website, termasuk kategori data desa yang digunakan untuk menampilkan informasi/statistik.
 
 **Cara mengakses:**
@@ -432,8 +404,6 @@ Halaman pengelolaan data pendukung website, termasuk kategori data desa yang dig
 ---
 
 ### 8. Manajemen Akun Administrator
-
-**URL:** `/admin/akun`
 
 Halaman pengelolaan akun administrator. Fitur ini memiliki pembatasan role dan hanya dapat digunakan oleh superadmin.
 
@@ -450,8 +420,6 @@ Halaman pengelolaan akun administrator. Fitur ini memiliki pembatasan role dan h
 
 ### 9. Tambah Administrator
 
-**URL:** `/admin/tambah-admin`
-
 Halaman untuk membuat akun administrator baru. Akses dibatasi untuk superadmin.
 
 **Cara mengakses:**
@@ -467,8 +435,6 @@ Halaman untuk membuat akun administrator baru. Akses dibatasi untuk superadmin.
 ---
 
 ### 10. Pengaturan Akun
-
-**URL:** `/admin/pengaturan-akun`
 
 Halaman pengaturan akun administrator yang sedang login, seperti mengubah username dan password sesuai fitur yang disediakan.
 
@@ -516,28 +482,6 @@ desa-padangan/
 ├── backup/           # File backup project
 └── README.md
 ```
-
----
-
-## ⚠️ Catatan
-
-- URL/route yang didokumentasikan mengikuti routing di repository. Jika route atau navigasi berubah, README perlu diperbarui.
-- Screenshot masih berupa placeholder. Simpan screenshot aktual di folder `docs/screenshots/`, lalu gunakan nama file yang sesuai pada README.
-- Jangan commit password, secret key, data pribadi, atau konfigurasi database produksi.
-- Akses admin harus diberikan hanya kepada pengguna yang berwenang.
-- Sebelum deploy atau mengubah konfigurasi hosting, lakukan backup database dan file website.
-
----
-
-## 👥 Kontribusi
-
-Perubahan pada website sebaiknya diuji di lingkungan lokal terlebih dahulu sebelum diterapkan ke website online.
-
-1. Fork atau clone repository.
-2. Buat branch untuk perubahan.
-3. Lakukan perubahan dan pengujian lokal.
-4. Commit perubahan dengan pesan yang jelas.
-5. Ajukan Pull Request jika menggunakan alur kontribusi bersama.
 
 ---
 

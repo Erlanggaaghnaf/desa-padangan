@@ -144,8 +144,17 @@ Halaman utama website yang menjadi pintu masuk pengunjung. Beranda menampilkan p
 **Screenshot:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot beranda -->
-![Screenshot Beranda](docs/screenshots/public-beranda.png)
+<p align="center">
+<img width="738" height="352" alt="image" src="https://github.com/user-attachments/assets/0395e01c-63ee-49e3-9766-6f0f7f743fab" />
+</p>
 
+<p align="center">
+<img width="738" height="355" alt="image" src="https://github.com/user-attachments/assets/210588fd-7c44-418c-9ba2-d9cafe60d059" />
+</p>
+
+<p align="center">
+<img width="738" height="353" alt="image" src="https://github.com/user-attachments/assets/22a44bb2-5777-445f-83e2-eef8749710b7" />
+</p>
 ---
 
 ### 2. Informasi Desa
@@ -161,7 +170,13 @@ Halaman yang berisi informasi umum/profil Desa Padangan, untuk membantu pengunju
 **Screenshot:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman Informasi Desa -->
-![Screenshot Informasi Desa](docs/screenshots/public-informasi-desa.png)
+<p align="center">
+<img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/463a7d3d-a108-4740-8900-6ad71da11ada" />
+</p>
+
+<p align="center">
+<img width="738" height="349" alt="image" src="https://github.com/user-attachments/assets/1a6743c4-b8e1-4fa6-8ea6-f60c9b420909" />
+</p>
 
 ---
 
@@ -178,7 +193,17 @@ Halaman penyajian data/statistik desa, seperti data demografi dan kategori data 
 **Screenshot:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman Data Desa -->
-![Screenshot Data Desa](docs/screenshots/public-data-desa.png)
+<p align="center">
+<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/cc255671-4bef-4b0b-966d-05752f57695b" />
+</p>
+
+<p align="center">
+<img width="738" height="349" alt="image" src="https://github.com/user-attachments/assets/c982654f-6731-4954-b94f-5a89a1da8eb0" />
+</p>
+
+<p align="center">
+<img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/c94415e5-7f39-4e2c-ad72-e9958d35c565" />
+</p>
 
 ---
 

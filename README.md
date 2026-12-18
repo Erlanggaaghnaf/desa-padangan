@@ -141,18 +141,11 @@ Halaman utama website yang menjadi pintu masuk pengunjung. Beranda menampilkan p
 1. Buka website.
 2. Klik logo/navigasi **Beranda**, atau buka URL utama.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot beranda -->
 <p align="center">
 <img width="738" height="352" alt="image" src="https://github.com/user-attachments/assets/0395e01c-63ee-49e3-9766-6f0f7f743fab" />
-</p>
-
-<p align="center">
-<img width="738" height="355" alt="image" src="https://github.com/user-attachments/assets/210588fd-7c44-418c-9ba2-d9cafe60d059" />
-</p>
-
-<p align="center">
 <img width="738" height="353" alt="image" src="https://github.com/user-attachments/assets/22a44bb2-5777-445f-83e2-eef8749710b7" />
 </p>
 ---
@@ -167,14 +160,11 @@ Halaman yang berisi informasi umum/profil Desa Padangan, untuk membantu pengunju
 1. Dari beranda, pilih menu **Informasi Desa** (atau menu informasi terkait).
 2. Atau buka `https://desapadangan.site/informasi`.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman Informasi Desa -->
 <p align="center">
 <img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/463a7d3d-a108-4740-8900-6ad71da11ada" />
-</p>
-
-<p align="center">
 <img width="738" height="349" alt="image" src="https://github.com/user-attachments/assets/1a6743c4-b8e1-4fa6-8ea6-f60c9b420909" />
 </p>
 
@@ -190,18 +180,12 @@ Halaman penyajian data/statistik desa, seperti data demografi dan kategori data 
 1. Buka menu **Data Desa** pada navigasi website.
 2. Atau buka `https://desapadangan.site/data-desa`.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman Data Desa -->
 <p align="center">
 <img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/cc255671-4bef-4b0b-966d-05752f57695b" />
-</p>
-
-<p align="center">
 <img width="738" height="349" alt="image" src="https://github.com/user-attachments/assets/c982654f-6731-4954-b94f-5a89a1da8eb0" />
-</p>
-
-<p align="center">
 <img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/c94415e5-7f39-4e2c-ad72-e9958d35c565" />
 </p>
 
@@ -217,10 +201,12 @@ Halaman daftar publikasi atau berita desa. Pengunjung dapat melihat daftar berit
 1. Pilih menu **Berita** dari navigasi.
 2. Klik salah satu berita untuk membuka halaman detail.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman daftar berita -->
-![Screenshot Berita Desa](docs/screenshots/public-berita.png)
+<p align="center">
+<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/98ecc072-025a-419f-af99-18f528c41918" />
+</p>
 
 ---
 
@@ -235,10 +221,12 @@ Halaman untuk membaca isi berita tertentu secara lengkap. `{id}` merupakan ID be
 2. Pilih salah satu berita.
 3. Klik berita tersebut untuk melihat detail.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman detail berita -->
-![Screenshot Detail Berita](docs/screenshots/public-detail-berita.png)
+<p align="center">
+<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/5b1f94c8-b771-43b6-bdec-157dcb9b0764" />
+</p>
 
 ---
 
@@ -252,10 +240,12 @@ Halaman dokumentasi foto kegiatan atau momen yang berkaitan dengan Desa Padangan
 1. Pilih menu **Galeri** dari navigasi website.
 2. Jelajahi foto-foto yang ditampilkan.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman Galeri -->
-![Screenshot Galeri](docs/screenshots/public-galeri.png)
+<p align="center">
+<img width="744" height="352" alt="image" src="https://github.com/user-attachments/assets/751f63a8-634d-44f3-824d-0de53ce30fcf" />
+</p>
 
 ---
 
@@ -269,10 +259,12 @@ Halaman informasi mengenai layanan yang tersedia di desa. Pengunjung dapat memba
 1. Pilih menu **Layanan** pada navigasi website.
 2. Cari dan baca informasi layanan yang dibutuhkan.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman Layanan -->
-![Screenshot Layanan Desa](docs/screenshots/public-layanan.png)
+<p align="center">
+<img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/c9d918b7-0dd4-4aef-a8d3-fcab734d64fd" />
+</p>
 
 ---
 
@@ -286,10 +278,13 @@ Halaman informasi publik yang menyediakan informasi/dokumen publik yang dipublik
 1. Pilih menu **PPID** atau **Informasi Publik**.
 2. Buka informasi atau dokumen yang tersedia.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman PPID -->
-![Screenshot PPID](docs/screenshots/public-ppid.png)
+<p align="center">
+<img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/3b24259a-8c89-4f4f-b434-a5f3aa923a1b" />
+<img width="738" height="349" alt="image" src="https://github.com/user-attachments/assets/f6f49ae4-dcaa-4194-96c8-8d5936904e2a" />
+</p>
 
 ---
 
@@ -307,10 +302,12 @@ Halaman/formulir yang digunakan masyarakat untuk menyampaikan pengaduan kepada p
 
 > Jangan memasukkan informasi sensitif yang tidak diperlukan. Formulir dapat dinonaktifkan atau tidak menerima kiriman jika konfigurasi keamanan belum tersedia.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot halaman/formulir pengaduan -->
-![Screenshot Pengaduan](docs/screenshots/public-pengaduan.png)
+<p align="center">
+<img width="738" height="355" alt="image" src="https://github.com/user-attachments/assets/210588fd-7c44-418c-9ba2-d9cafe60d059" />
+</p>
 
 ---
 
@@ -320,23 +317,7 @@ Area admin digunakan oleh administrator untuk mengelola konten dan data website.
 
 > URL admin berikut menggunakan pola route website. Akses langsung ke halaman yang dilindungi akan mengarahkan pengguna yang belum login ke halaman login.
 
-### 1. Login Admin
-
-Halaman autentikasi untuk administrator sebelum masuk ke panel pengelolaan.
-
-**Cara mengakses:**
-1. Buka URL login admin.
-2. Isi username dan password.
-3. Klik tombol login.
-
-**Screenshot:**
-
-<!-- TODO: Ganti placeholder ini dengan screenshot Login Admin -->
-![Screenshot Login Admin](docs/screenshots/admin-login.png)
-
----
-
-### 2. Dashboard Admin
+### 1. Dashboard Admin
 
 Halaman ringkasan/dashboard setelah administrator berhasil login. Dashboard menyediakan gambaran aktivitas atau ringkasan pengelolaan website.
 
@@ -344,14 +325,16 @@ Halaman ringkasan/dashboard setelah administrator berhasil login. Dashboard meny
 1. Login melalui halaman admin.
 2. Dashboard akan terbuka setelah login, atau klik menu **Dashboard**.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot Dashboard Admin -->
-![Screenshot Dashboard Admin](docs/screenshots/admin-dashboard.png)
+<p align="center">
+<img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/16369714-6559-4067-b47c-0ebba6426497" />
+</p>
 
 ---
 
-### 3. Manajemen Berita
+### 2. Manajemen Berita
 
 Halaman untuk mengelola publikasi berita, termasuk membuat, mengubah, dan mengelola berita yang ditampilkan pada halaman public sesuai fitur yang tersedia.
 
@@ -359,14 +342,17 @@ Halaman untuk mengelola publikasi berita, termasuk membuat, mengubah, dan mengel
 1. Login ke admin.
 2. Pilih menu **Berita** pada sidebar/navigasi admin.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot Manajemen Berita -->
-![Screenshot Manajemen Berita](docs/screenshots/admin-berita.png)
+<p align="center">
+<img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/9462b85a-9b2b-465d-9f80-6b6863f39c69" />
+<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/2ae406bb-e4a8-4fab-b342-5350b1cfe16a" />
+</p>
 
 ---
 
-### 4. Manajemen Galeri
+### 3. Manajemen Galeri
 
 Halaman untuk mengelola foto dokumentasi yang ditampilkan pada galeri publik.
 
@@ -375,14 +361,17 @@ Halaman untuk mengelola foto dokumentasi yang ditampilkan pada galeri publik.
 2. Pilih menu **Galeri**.
 3. Gunakan fitur pengelolaan foto yang tersedia.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot Manajemen Galeri -->
-![Screenshot Manajemen Galeri](docs/screenshots/admin-galeri.png)
+<p align="center">
+<img width="738" height="352" alt="image" src="https://github.com/user-attachments/assets/6ba2b98e-fdee-4904-9d3d-ec3859af1308" />
+<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/5c7f3cba-35ef-4793-a215-456ce22b2f59" />
+</p>
 
 ---
 
-### 5. Manajemen Layanan
+### 4. Manajemen Layanan
 
 Halaman untuk mengelola informasi layanan desa yang ditampilkan kepada pengunjung.
 
@@ -390,14 +379,17 @@ Halaman untuk mengelola informasi layanan desa yang ditampilkan kepada pengunjun
 1. Login ke admin.
 2. Pilih menu **Layanan**.
 
-**Screenshot:**
+**Tampilan:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot Manajemen Layanan -->
-![Screenshot Manajemen Layanan](docs/screenshots/admin-layanan.png)
+<p align="center">
+<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/6ab1988d-2f7c-448c-9697-5c8771cc2165" />
+<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/0b6c17cd-9f84-461d-9e67-d156086defc8" />
+</p>
 
 ---
 
-### 6. Pengelolaan Pengaduan
+### 5. Pengelolaan Pengaduan
 
 Halaman admin untuk melihat dan mengelola pengaduan yang masuk dari masyarakat.
 
@@ -406,14 +398,9 @@ Halaman admin untuk melihat dan mengelola pengaduan yang masuk dari masyarakat.
 2. Pilih menu **Pengaduan**.
 3. Pilih pengaduan untuk melihat detail atau memperbarui pengelolaan/status sesuai fitur yang tersedia.
 
-**Screenshot:**
-
-<!-- TODO: Ganti placeholder ini dengan screenshot Pengelolaan Pengaduan -->
-![Screenshot Pengelolaan Pengaduan](docs/screenshots/admin-pengaduan.png)
-
 ---
 
-### 7. Master Data
+### 6. Master Data
 
 Halaman pengelolaan data pendukung website, termasuk kategori data desa yang digunakan untuk menampilkan informasi/statistik.
 
@@ -424,11 +411,15 @@ Halaman pengelolaan data pendukung website, termasuk kategori data desa yang dig
 **Screenshot:**
 
 <!-- TODO: Ganti placeholder ini dengan screenshot Master Data -->
-![Screenshot Master Data](docs/screenshots/admin-master-data.png)
+<p align="center">
+<img width="738" height="351" alt="image" src="https://github.com/user-attachments/assets/f83aef14-cce4-4b70-a005-008db0e51463" />
+<img width="738" height="348" alt="image" src="https://github.com/user-attachments/assets/5cedbbd7-232b-4f23-8c09-bfbd689c7985" />
+<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/01b844fa-2114-441f-a85e-6e344dd5dade" />
+</p>
 
 ---
 
-### 8. Manajemen Akun Administrator
+### 7. Manajemen Akun Administrator
 
 Halaman pengelolaan akun administrator. Fitur ini memiliki pembatasan role dan hanya dapat digunakan oleh superadmin.
 
@@ -443,7 +434,7 @@ Halaman pengelolaan akun administrator. Fitur ini memiliki pembatasan role dan h
 
 ---
 
-### 9. Tambah Administrator
+### 8. Tambah Administrator
 
 Halaman untuk membuat akun administrator baru. Akses dibatasi untuk superadmin.
 
@@ -459,7 +450,7 @@ Halaman untuk membuat akun administrator baru. Akses dibatasi untuk superadmin.
 
 ---
 
-### 10. Pengaturan Akun
+### 9. Pengaturan Akun
 
 Halaman pengaturan akun administrator yang sedang login, seperti mengubah username dan password sesuai fitur yang disediakan.
 
